@@ -1,20 +1,20 @@
-# Dracula for [Directory Opus](https://www.gpsoft.com.au/)
+# Dracula for [Directory Opus](https://www.gpsoft.com.au)
 
-> A dark theme for [Directory Opus](https://www.gpsoft.com.au/).
+> A dark theme for [Directory Opus](https://www.gpsoft.com.au).
 
-![Screenshot](./DirectoryOpusScreenshot.png)
+![Screenshot](./screenshot.png)
 
 ## Install
 
-All instructions can be found at [draculatheme.com/foobar](https://draculatheme.com/foobar).
+All instructions can be found at [draculatheme.com/directory-opus](https://draculatheme.com/directory-opus).
 
 ## Team
 
-This theme is maintained by the following person(s) and a bunch of [awesome contributors](https://github.com/dracula/foobar/graphs/contributors).
+This theme is maintained by the following person(s) and a bunch of [awesome contributors](https://github.com/dracula/directory-opus/graphs/contributors).
 
-| [![Zeno Rocha](https://github.com/zenorocha.png?size=100)](https://github.com/zenorocha) | [![Lucas de França](https://github.com/luxonauta.png?size=100)](https://github.com/luxonauta) |
-| ---------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| [Zeno Rocha](https://github.com/zenorocha)                                               | [Lucas de França](https://github.com/luxonauta)                                               |
+| [![Tyler](https://github.com/EndorEwoksFC.png?size=100)](https://github.com/EndorEwoksFC) |
+| ----------------------------------------------------------------------------------------- |
+| [Tyler](https://github.com/EndorEwoksFC)                                                  |
 
 ## Community
 
